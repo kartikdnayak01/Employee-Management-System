@@ -46,9 +46,6 @@ EmployeeManagementSystem/
 │  
 ├── main/  
 │   └── MainApp.java  
-│  
-├── gui/  
-│   └── EmployeeGUI.java  
 
 ---
 
